@@ -1,0 +1,49 @@
+{
+  "type": "filament",
+  "name": "VRTX PLA CFRP CF Core @base",
+  "inherits": "fdm_filament_pla",
+  "instantiation": "false",
+  "filament_vendor": [
+    "VRTX"
+  ],
+  "filament_type": [
+    "PLA-CF"
+  ],
+  "from": "system",
+  "filament_diameter": [
+    "1.75"
+  ],
+  "filament_density": [
+    "1.28"
+  ],
+  "nozzle_temperature_initial_layer": [
+    "235"
+  ],
+  "nozzle_temperature": [
+    "230"
+  ],
+  "hot_plate_temp_initial_layer": [
+    "65"
+  ],
+  "hot_plate_temp": [
+    "60"
+  ],
+  "textured_plate_temp_initial_layer": [
+    "65"
+  ],
+  "textured_plate_temp": [
+    "60"
+  ],
+  "fan_min_speed": [
+    "40"
+  ],
+  "fan_max_speed": [
+    "80"
+  ],
+  "close_fan_the_first_x_layers": [
+    "3"
+  ],
+  "filament_max_volumetric_speed": [
+    "14"
+  ]
+}

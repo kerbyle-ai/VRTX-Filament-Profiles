@@ -1,0 +1,10 @@
+{
+  "type": "filament",
+  "name": "VRTX PLA PRO @System",
+  "from": "system",
+  "instantiation": "true",
+  "inherits": "VRTX PLA PRO @base",
+  "filament_id": "OFsEjdrV",
+  "setting_id": "JLWcDOGYFfBtjDus",
+  "compatible_printers": []
+}

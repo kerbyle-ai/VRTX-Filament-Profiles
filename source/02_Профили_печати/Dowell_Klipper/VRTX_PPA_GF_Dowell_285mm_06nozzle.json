@@ -1,0 +1,43 @@
+{
+  "type": "filament",
+  "name": "VRTX PPA-GF / M-Shape PPA-GF30 (Dowell 2.85mm, 0.6mm)",
+  "filament_vendor": [
+    "VRTX (3dvortex.ru)"
+  ],
+  "filament_type": [
+    "PPA-GF"
+  ],
+  "filament_diameter": [
+    "2.85"
+  ],
+  "filament_density": [
+    "1.4"
+  ],
+  "nozzle_temperature_initial_layer": [
+    "290"
+  ],
+  "nozzle_temperature": [
+    "295"
+  ],
+  "hot_plate_temp_initial_layer": [
+    "105"
+  ],
+  "hot_plate_temp": [
+    "105"
+  ],
+  "fan_min_speed": [
+    "0"
+  ],
+  "fan_max_speed": [
+    "10"
+  ],
+  "close_fan_the_first_x_layers": [
+    "3"
+  ],
+  "filament_max_volumetric_speed": [
+    "16"
+  ],
+  "filament_notes": [
+    "Dowell 2.85mm, 0.6-0.8mm carbide/hardened nozzle, dry 90C 8h"
+  ]
+}

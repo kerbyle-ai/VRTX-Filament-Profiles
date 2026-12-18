@@ -1,0 +1,10 @@
+{
+  "type": "filament",
+  "name": "VRTX PC-PBT @System",
+  "from": "system",
+  "instantiation": "true",
+  "inherits": "VRTX PC-PBT @base",
+  "filament_id": "OFeKs4E6",
+  "setting_id": "11M7hzHz0AH6lcXc",
+  "compatible_printers": []
+}

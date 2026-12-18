@@ -1,0 +1,10 @@
+{
+  "type": "filament",
+  "name": "VRTX TPU-CF 70D @System",
+  "from": "system",
+  "instantiation": "true",
+  "inherits": "VRTX TPU-CF 70D @base",
+  "filament_id": "OFWhQiPR",
+  "setting_id": "9RCn5dfWf9xHmAgC",
+  "compatible_printers": []
+}

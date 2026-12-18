@@ -1,0 +1,10 @@
+{
+  "type": "filament",
+  "name": "VRTX PET-CF @System",
+  "from": "system",
+  "instantiation": "true",
+  "inherits": "VRTX PET-CF @base",
+  "filament_id": "OFVmoJG7",
+  "setting_id": "OW8yhxnuGQvUYAM7",
+  "compatible_printers": []
+}

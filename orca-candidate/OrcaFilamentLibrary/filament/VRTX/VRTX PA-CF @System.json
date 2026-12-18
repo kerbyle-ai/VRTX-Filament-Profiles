@@ -1,0 +1,10 @@
+{
+  "type": "filament",
+  "name": "VRTX PA-CF @System",
+  "from": "system",
+  "instantiation": "true",
+  "inherits": "VRTX PA-CF @base",
+  "filament_id": "OFdtGl7l",
+  "setting_id": "Op10XvR5Dlwa5ycM",
+  "compatible_printers": []
+}

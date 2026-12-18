@@ -1,0 +1,10 @@
+{
+  "type": "filament",
+  "name": "VRTX ASA-GF @System",
+  "from": "system",
+  "instantiation": "true",
+  "inherits": "VRTX ASA-GF @base",
+  "filament_id": "OFtniKZs",
+  "setting_id": "aZKYd8wVdPhhL7HP",
+  "compatible_printers": []
+}

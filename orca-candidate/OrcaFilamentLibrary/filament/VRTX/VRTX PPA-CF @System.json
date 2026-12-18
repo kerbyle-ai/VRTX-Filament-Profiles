@@ -1,0 +1,10 @@
+{
+  "type": "filament",
+  "name": "VRTX PPA-CF @System",
+  "from": "system",
+  "instantiation": "true",
+  "inherits": "VRTX PPA-CF @base",
+  "filament_id": "OFLmg8cc",
+  "setting_id": "kmAN1VVSDhiIuwMz",
+  "compatible_printers": []
+}

@@ -1,0 +1,10 @@
+{
+  "type": "filament",
+  "name": "VRTX PETG ESD @System",
+  "from": "system",
+  "instantiation": "true",
+  "inherits": "VRTX PETG ESD @base",
+  "filament_id": "OFhEpNM3",
+  "setting_id": "sEZ0frUdVGTmqgN4",
+  "compatible_printers": []
+}

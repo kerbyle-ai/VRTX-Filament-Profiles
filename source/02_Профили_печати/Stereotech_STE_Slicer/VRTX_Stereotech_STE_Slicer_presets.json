@@ -1,0 +1,90 @@
+[
+  {
+    "material": "VRTX PA-HT CF",
+    "nozzle_C": "285–295 °C",
+    "bed_C": "95–105 °C",
+    "chamber_C": "50–65 °C (опц.)",
+    "fan": "0–15 %",
+    "speed": "35–60 мм/с",
+    "nozzle_type": "0,5–0,6 мм закал.",
+    "drying": "85 °C / 8 ч",
+    "application": "Силовые 5D-детали, кронштейны, оснастка"
+  },
+  {
+    "material": "VRTX PPA-CF",
+    "nozzle_C": "295–305 °C",
+    "bed_C": "105–115 °C",
+    "chamber_C": "60–75 °C",
+    "fan": "0–10 %",
+    "speed": "30–50 мм/с",
+    "nozzle_type": "0,5–0,6 мм закал.",
+    "drying": "90 °C / 8 ч",
+    "application": "Замена металла, HDT до 227 °C"
+  },
+  {
+    "material": "VRTX PPA-GF / PPA-GF30",
+    "nozzle_C": "290–300 °C",
+    "bed_C": "100–110 °C",
+    "chamber_C": "55–70 °C",
+    "fan": "0–10 %",
+    "speed": "35–55 мм/с",
+    "nozzle_type": "0,5–0,6 мм закал.",
+    "drying": "90 °C / 8 ч",
+    "application": "Диэлектрические силовые узлы 5D"
+  },
+  {
+    "material": "VRTX PC-CF",
+    "nozzle_C": "285–295 °C",
+    "bed_C": "105–115 °C",
+    "chamber_C": "60–70 °C",
+    "fan": "0–15 %",
+    "speed": "35–60 мм/с",
+    "nozzle_type": "0,5–0,6 мм закал.",
+    "drying": "85 °C / 8 ч",
+    "application": "Термонагруженные корпуса и кожухи"
+  },
+  {
+    "material": "VRTX PET-CF",
+    "nozzle_C": "280–290 °C",
+    "bed_C": "75–85 °C",
+    "chamber_C": "40–50 °C (опц.)",
+    "fan": "10–25 %",
+    "speed": "40–65 мм/с",
+    "nozzle_type": "0,5–0,6 мм закал.",
+    "drying": "80 °C / 8 ч",
+    "application": "Стабильная геометрия, мин. гигроскопичность"
+  },
+  {
+    "material": "VRTX ASA-CF",
+    "nozzle_C": "270–280 °C",
+    "bed_C": "95–105 °C",
+    "chamber_C": "45–55 °C",
+    "fan": "10–20 %",
+    "speed": "40–70 мм/с",
+    "nozzle_type": "0,5–0,6 мм закал.",
+    "drying": "70 °C / 6 ч",
+    "application": "Уличные корпуса, УФ-стойкие обтекатели"
+  },
+  {
+    "material": "VRTX PETG-CF / PETG-GF",
+    "nozzle_C": "255–265 °C",
+    "bed_C": "75–80 °C",
+    "chamber_C": "Без подогрева",
+    "fan": "15–30 %",
+    "speed": "45–80 мм/с",
+    "nozzle_type": "0,4–0,6 мм закал.",
+    "drying": "65 °C / 6 ч",
+    "application": "Функциональные детали, радиопрозрачные кожухи"
+  },
+  {
+    "material": "VRTX PETG ESD",
+    "nozzle_C": "235–245 °C",
+    "bed_C": "75–85 °C",
+    "chamber_C": "Без подогрева",
+    "fan": "10–25 %",
+    "speed": "40–60 мм/с",
+    "nozzle_type": "0,4–0,6 мм закал.",
+    "drying": "55 °C / 4 ч",
+    "application": "Антистатические ложементы и корпуса электроники"
+  }
+]

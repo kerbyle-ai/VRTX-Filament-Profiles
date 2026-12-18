@@ -1,0 +1,10 @@
+{
+  "type": "filament",
+  "name": "VRTX PETG PRO @System",
+  "from": "system",
+  "instantiation": "true",
+  "inherits": "VRTX PETG PRO @base",
+  "filament_id": "OF2GSvMC",
+  "setting_id": "jysNKvw5xjW2zD9j",
+  "compatible_printers": []
+}

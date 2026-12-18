@@ -1,0 +1,49 @@
+{
+  "type": "filament",
+  "name": "VRTX PA-CF @base",
+  "inherits": "fdm_filament_pa",
+  "instantiation": "false",
+  "filament_vendor": [
+    "VRTX"
+  ],
+  "filament_type": [
+    "PA-CF"
+  ],
+  "from": "system",
+  "filament_diameter": [
+    "1.75"
+  ],
+  "filament_density": [
+    "1.18"
+  ],
+  "nozzle_temperature_initial_layer": [
+    "285"
+  ],
+  "nozzle_temperature": [
+    "280"
+  ],
+  "hot_plate_temp_initial_layer": [
+    "95"
+  ],
+  "hot_plate_temp": [
+    "90"
+  ],
+  "textured_plate_temp_initial_layer": [
+    "95"
+  ],
+  "textured_plate_temp": [
+    "90"
+  ],
+  "fan_min_speed": [
+    "0"
+  ],
+  "fan_max_speed": [
+    "20"
+  ],
+  "close_fan_the_first_x_layers": [
+    "3"
+  ],
+  "filament_max_volumetric_speed": [
+    "10"
+  ]
+}

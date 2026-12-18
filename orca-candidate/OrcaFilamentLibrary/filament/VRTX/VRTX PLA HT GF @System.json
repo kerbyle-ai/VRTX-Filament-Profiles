@@ -1,0 +1,10 @@
+{
+  "type": "filament",
+  "name": "VRTX PLA HT GF @System",
+  "from": "system",
+  "instantiation": "true",
+  "inherits": "VRTX PLA HT GF @base",
+  "filament_id": "OFKNvnqR",
+  "setting_id": "YB4anBJXJbJHMx9S",
+  "compatible_printers": []
+}

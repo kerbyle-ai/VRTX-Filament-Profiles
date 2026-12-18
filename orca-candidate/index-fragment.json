@@ -1,0 +1,196 @@
+{
+  "filament_list": [
+    {
+      "name": "VRTX ABS PRO @base",
+      "sub_path": "filament/VRTX/VRTX ABS PRO @base.json"
+    },
+    {
+      "name": "VRTX ABS PRO @System",
+      "sub_path": "filament/VRTX/VRTX ABS PRO @System.json"
+    },
+    {
+      "name": "VRTX ASA-CF @base",
+      "sub_path": "filament/VRTX/VRTX ASA-CF @base.json"
+    },
+    {
+      "name": "VRTX ASA-CF @System",
+      "sub_path": "filament/VRTX/VRTX ASA-CF @System.json"
+    },
+    {
+      "name": "VRTX ASA-GF @base",
+      "sub_path": "filament/VRTX/VRTX ASA-GF @base.json"
+    },
+    {
+      "name": "VRTX ASA-GF @System",
+      "sub_path": "filament/VRTX/VRTX ASA-GF @System.json"
+    },
+    {
+      "name": "VRTX PA-CF @base",
+      "sub_path": "filament/VRTX/VRTX PA-CF @base.json"
+    },
+    {
+      "name": "VRTX PA-CF @System",
+      "sub_path": "filament/VRTX/VRTX PA-CF @System.json"
+    },
+    {
+      "name": "VRTX PA-HT CF @base",
+      "sub_path": "filament/VRTX/VRTX PA-HT CF @base.json"
+    },
+    {
+      "name": "VRTX PA-HT CF @System",
+      "sub_path": "filament/VRTX/VRTX PA-HT CF @System.json"
+    },
+    {
+      "name": "VRTX PA-HT GF @base",
+      "sub_path": "filament/VRTX/VRTX PA-HT GF @base.json"
+    },
+    {
+      "name": "VRTX PA-HT GF @System",
+      "sub_path": "filament/VRTX/VRTX PA-HT GF @System.json"
+    },
+    {
+      "name": "VRTX PC-CF @base",
+      "sub_path": "filament/VRTX/VRTX PC-CF @base.json"
+    },
+    {
+      "name": "VRTX PC-CF @System",
+      "sub_path": "filament/VRTX/VRTX PC-CF @System.json"
+    },
+    {
+      "name": "VRTX PC-GF @base",
+      "sub_path": "filament/VRTX/VRTX PC-GF @base.json"
+    },
+    {
+      "name": "VRTX PC-GF @System",
+      "sub_path": "filament/VRTX/VRTX PC-GF @System.json"
+    },
+    {
+      "name": "VRTX PC-PBT @base",
+      "sub_path": "filament/VRTX/VRTX PC-PBT @base.json"
+    },
+    {
+      "name": "VRTX PC-PBT @System",
+      "sub_path": "filament/VRTX/VRTX PC-PBT @System.json"
+    },
+    {
+      "name": "VRTX PET-CF @base",
+      "sub_path": "filament/VRTX/VRTX PET-CF @base.json"
+    },
+    {
+      "name": "VRTX PET-CF @System",
+      "sub_path": "filament/VRTX/VRTX PET-CF @System.json"
+    },
+    {
+      "name": "VRTX PET-GF @base",
+      "sub_path": "filament/VRTX/VRTX PET-GF @base.json"
+    },
+    {
+      "name": "VRTX PET-GF @System",
+      "sub_path": "filament/VRTX/VRTX PET-GF @System.json"
+    },
+    {
+      "name": "VRTX PETG-CF @base",
+      "sub_path": "filament/VRTX/VRTX PETG-CF @base.json"
+    },
+    {
+      "name": "VRTX PETG-CF @System",
+      "sub_path": "filament/VRTX/VRTX PETG-CF @System.json"
+    },
+    {
+      "name": "VRTX PETG-GF @base",
+      "sub_path": "filament/VRTX/VRTX PETG-GF @base.json"
+    },
+    {
+      "name": "VRTX PETG-GF @System",
+      "sub_path": "filament/VRTX/VRTX PETG-GF @System.json"
+    },
+    {
+      "name": "VRTX PETG ESD @base",
+      "sub_path": "filament/VRTX/VRTX PETG ESD @base.json"
+    },
+    {
+      "name": "VRTX PETG ESD @System",
+      "sub_path": "filament/VRTX/VRTX PETG ESD @System.json"
+    },
+    {
+      "name": "VRTX PETG PRO @base",
+      "sub_path": "filament/VRTX/VRTX PETG PRO @base.json"
+    },
+    {
+      "name": "VRTX PETG PRO @System",
+      "sub_path": "filament/VRTX/VRTX PETG PRO @System.json"
+    },
+    {
+      "name": "VRTX PLA CFRP CF Core @base",
+      "sub_path": "filament/VRTX/VRTX PLA CFRP CF Core @base.json"
+    },
+    {
+      "name": "VRTX PLA CFRP CF Core @System",
+      "sub_path": "filament/VRTX/VRTX PLA CFRP CF Core @System.json"
+    },
+    {
+      "name": "VRTX PLA HT GF @base",
+      "sub_path": "filament/VRTX/VRTX PLA HT GF @base.json"
+    },
+    {
+      "name": "VRTX PLA HT GF @System",
+      "sub_path": "filament/VRTX/VRTX PLA HT GF @System.json"
+    },
+    {
+      "name": "VRTX PLA HT @base",
+      "sub_path": "filament/VRTX/VRTX PLA HT @base.json"
+    },
+    {
+      "name": "VRTX PLA HT @System",
+      "sub_path": "filament/VRTX/VRTX PLA HT @System.json"
+    },
+    {
+      "name": "VRTX PLA PRO @base",
+      "sub_path": "filament/VRTX/VRTX PLA PRO @base.json"
+    },
+    {
+      "name": "VRTX PLA PRO @System",
+      "sub_path": "filament/VRTX/VRTX PLA PRO @System.json"
+    },
+    {
+      "name": "VRTX PP-CF @base",
+      "sub_path": "filament/VRTX/VRTX PP-CF @base.json"
+    },
+    {
+      "name": "VRTX PP-CF @System",
+      "sub_path": "filament/VRTX/VRTX PP-CF @System.json"
+    },
+    {
+      "name": "VRTX PPA-CF @base",
+      "sub_path": "filament/VRTX/VRTX PPA-CF @base.json"
+    },
+    {
+      "name": "VRTX PPA-CF @System",
+      "sub_path": "filament/VRTX/VRTX PPA-CF @System.json"
+    },
+    {
+      "name": "VRTX PPA-GF @base",
+      "sub_path": "filament/VRTX/VRTX PPA-GF @base.json"
+    },
+    {
+      "name": "VRTX PPA-GF @System",
+      "sub_path": "filament/VRTX/VRTX PPA-GF @System.json"
+    },
+    {
+      "name": "VRTX TPU-CF 70D @base",
+      "sub_path": "filament/VRTX/VRTX TPU-CF 70D @base.json"
+    },
+    {
+      "name": "VRTX TPU-CF 70D @System",
+      "sub_path": "filament/VRTX/VRTX TPU-CF 70D @System.json"
+    },
+    {
+      "name": "VRTX TPU 95A @base",
+      "sub_path": "filament/VRTX/VRTX TPU 95A @base.json"
+    },
+    {
+      "name": "VRTX TPU 95A @System",
+      "sub_path": "filament/VRTX/VRTX TPU 95A @System.json"
+    }
+  ]
+}

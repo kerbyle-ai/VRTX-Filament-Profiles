@@ -1,0 +1,49 @@
+{
+  "type": "filament",
+  "name": "VRTX ASA-CF @base",
+  "inherits": "fdm_filament_asa",
+  "instantiation": "false",
+  "filament_vendor": [
+    "VRTX"
+  ],
+  "filament_type": [
+    "ASA-CF"
+  ],
+  "from": "system",
+  "filament_diameter": [
+    "1.75"
+  ],
+  "filament_density": [
+    "1.16"
+  ],
+  "nozzle_temperature_initial_layer": [
+    "275"
+  ],
+  "nozzle_temperature": [
+    "270"
+  ],
+  "hot_plate_temp_initial_layer": [
+    "100"
+  ],
+  "hot_plate_temp": [
+    "100"
+  ],
+  "textured_plate_temp_initial_layer": [
+    "100"
+  ],
+  "textured_plate_temp": [
+    "100"
+  ],
+  "fan_min_speed": [
+    "10"
+  ],
+  "fan_max_speed": [
+    "25"
+  ],
+  "close_fan_the_first_x_layers": [
+    "3"
+  ],
+  "filament_max_volumetric_speed": [
+    "12"
+  ]
+}

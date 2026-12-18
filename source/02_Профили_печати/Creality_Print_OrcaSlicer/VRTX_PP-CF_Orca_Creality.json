@@ -1,0 +1,55 @@
+{
+  "type": "filament",
+  "name": "VRTX PP-CF @VRTX",
+  "from": "User",
+  "inherits": "Generic PA-CF",
+  "filament_vendor": [
+    "VRTX (3dvortex.ru)"
+  ],
+  "filament_type": [
+    "PP"
+  ],
+  "filament_diameter": [
+    "1.75"
+  ],
+  "filament_density": [
+    "0.98"
+  ],
+  "filament_cost": [
+    "4230"
+  ],
+  "nozzle_temperature_initial_layer": [
+    "245"
+  ],
+  "nozzle_temperature": [
+    "240"
+  ],
+  "hot_plate_temp_initial_layer": [
+    "65"
+  ],
+  "hot_plate_temp": [
+    "65"
+  ],
+  "textured_plate_temp_initial_layer": [
+    "65"
+  ],
+  "textured_plate_temp": [
+    "65"
+  ],
+  "fan_min_speed": [
+    "10"
+  ],
+  "fan_max_speed": [
+    "30"
+  ],
+  "close_fan_the_first_x_layers": [
+    "3"
+  ],
+  "filament_max_volumetric_speed": [
+    "10"
+  ],
+  "filament_notes": [
+    "VRTX Official Preset (3dvortex.ru). Drying: 60 C, 4 h (PP tape / Magigoo PP). Support: info@3dvortex.ru"
+  ],
+  "version": "1.0.0.0"
+}

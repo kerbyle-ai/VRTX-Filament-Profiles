@@ -1,0 +1,49 @@
+{
+  "type": "filament",
+  "name": "VRTX PET-GF @base",
+  "inherits": "fdm_filament_pet",
+  "instantiation": "false",
+  "filament_vendor": [
+    "VRTX"
+  ],
+  "filament_type": [
+    "PET-GF"
+  ],
+  "from": "system",
+  "filament_diameter": [
+    "1.75"
+  ],
+  "filament_density": [
+    "1.38"
+  ],
+  "nozzle_temperature_initial_layer": [
+    "285"
+  ],
+  "nozzle_temperature": [
+    "280"
+  ],
+  "hot_plate_temp_initial_layer": [
+    "80"
+  ],
+  "hot_plate_temp": [
+    "80"
+  ],
+  "textured_plate_temp_initial_layer": [
+    "80"
+  ],
+  "textured_plate_temp": [
+    "80"
+  ],
+  "fan_min_speed": [
+    "10"
+  ],
+  "fan_max_speed": [
+    "30"
+  ],
+  "close_fan_the_first_x_layers": [
+    "3"
+  ],
+  "filament_max_volumetric_speed": [
+    "10"
+  ]
+}

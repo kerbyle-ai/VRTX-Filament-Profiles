@@ -1,0 +1,10 @@
+{
+  "type": "filament",
+  "name": "VRTX ABS PRO @System",
+  "from": "system",
+  "instantiation": "true",
+  "inherits": "VRTX ABS PRO @base",
+  "filament_id": "OFKmMGN4",
+  "setting_id": "kGz7FLfaxrUgerf6",
+  "compatible_printers": []
+}

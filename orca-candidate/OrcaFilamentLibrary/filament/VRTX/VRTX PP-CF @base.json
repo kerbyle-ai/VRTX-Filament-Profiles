@@ -1,0 +1,49 @@
+{
+  "type": "filament",
+  "name": "VRTX PP-CF @base",
+  "inherits": "fdm_filament_pp",
+  "instantiation": "false",
+  "filament_vendor": [
+    "VRTX"
+  ],
+  "filament_type": [
+    "PP"
+  ],
+  "from": "system",
+  "filament_diameter": [
+    "1.75"
+  ],
+  "filament_density": [
+    "0.98"
+  ],
+  "nozzle_temperature_initial_layer": [
+    "245"
+  ],
+  "nozzle_temperature": [
+    "240"
+  ],
+  "hot_plate_temp_initial_layer": [
+    "65"
+  ],
+  "hot_plate_temp": [
+    "65"
+  ],
+  "textured_plate_temp_initial_layer": [
+    "65"
+  ],
+  "textured_plate_temp": [
+    "65"
+  ],
+  "fan_min_speed": [
+    "10"
+  ],
+  "fan_max_speed": [
+    "30"
+  ],
+  "close_fan_the_first_x_layers": [
+    "3"
+  ],
+  "filament_max_volumetric_speed": [
+    "10"
+  ]
+}

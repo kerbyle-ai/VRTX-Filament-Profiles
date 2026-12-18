@@ -1,0 +1,10 @@
+{
+  "type": "filament",
+  "name": "VRTX PC-GF @System",
+  "from": "system",
+  "instantiation": "true",
+  "inherits": "VRTX PC-GF @base",
+  "filament_id": "OFTbpJOY",
+  "setting_id": "8ZnJ5YIPEqZ0jVhy",
+  "compatible_printers": []
+}

@@ -1,0 +1,10 @@
+{
+  "type": "filament",
+  "name": "VRTX PETG-CF @System",
+  "from": "system",
+  "instantiation": "true",
+  "inherits": "VRTX PETG-CF @base",
+  "filament_id": "OFLMucrU",
+  "setting_id": "Nv9MY4T7nM3FK5Ms",
+  "compatible_printers": []
+}

@@ -1,0 +1,43 @@
+{
+  "type": "filament",
+  "name": "VRTX PETG-CF / GF (Dowell 2.85mm, 0.6mm)",
+  "filament_vendor": [
+    "VRTX (3dvortex.ru)"
+  ],
+  "filament_type": [
+    "PETG-CF"
+  ],
+  "filament_diameter": [
+    "2.85"
+  ],
+  "filament_density": [
+    "1.29"
+  ],
+  "nozzle_temperature_initial_layer": [
+    "255"
+  ],
+  "nozzle_temperature": [
+    "258"
+  ],
+  "hot_plate_temp_initial_layer": [
+    "78"
+  ],
+  "hot_plate_temp": [
+    "75"
+  ],
+  "fan_min_speed": [
+    "0"
+  ],
+  "fan_max_speed": [
+    "30"
+  ],
+  "close_fan_the_first_x_layers": [
+    "3"
+  ],
+  "filament_max_volumetric_speed": [
+    "22"
+  ],
+  "filament_notes": [
+    "Dowell 2.85mm, 0.6mm hardened nozzle, extruder_top +10C"
+  ]
+}

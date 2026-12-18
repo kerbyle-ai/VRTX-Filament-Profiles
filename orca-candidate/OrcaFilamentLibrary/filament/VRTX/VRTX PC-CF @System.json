@@ -1,0 +1,10 @@
+{
+  "type": "filament",
+  "name": "VRTX PC-CF @System",
+  "from": "system",
+  "instantiation": "true",
+  "inherits": "VRTX PC-CF @base",
+  "filament_id": "OFLQQFrw",
+  "setting_id": "5MA7qEkfpO7Jum3d",
+  "compatible_printers": []
+}

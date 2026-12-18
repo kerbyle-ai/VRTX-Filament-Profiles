@@ -1,0 +1,55 @@
+{
+  "type": "filament",
+  "name": "VRTX TPU 95A @VRTX",
+  "from": "User",
+  "inherits": "Generic TPU",
+  "filament_vendor": [
+    "VRTX (3dvortex.ru)"
+  ],
+  "filament_type": [
+    "TPU"
+  ],
+  "filament_diameter": [
+    "1.75"
+  ],
+  "filament_density": [
+    "1.21"
+  ],
+  "filament_cost": [
+    "2490"
+  ],
+  "nozzle_temperature_initial_layer": [
+    "228"
+  ],
+  "nozzle_temperature": [
+    "225"
+  ],
+  "hot_plate_temp_initial_layer": [
+    "50"
+  ],
+  "hot_plate_temp": [
+    "45"
+  ],
+  "textured_plate_temp_initial_layer": [
+    "50"
+  ],
+  "textured_plate_temp": [
+    "45"
+  ],
+  "fan_min_speed": [
+    "40"
+  ],
+  "fan_max_speed": [
+    "80"
+  ],
+  "close_fan_the_first_x_layers": [
+    "3"
+  ],
+  "filament_max_volumetric_speed": [
+    "4.5"
+  ],
+  "filament_notes": [
+    "VRTX Official Preset (3dvortex.ru). Drying: 55 C, 4 h (Direct drive). Support: info@3dvortex.ru"
+  ],
+  "version": "1.0.0.0"
+}

@@ -1,0 +1,43 @@
+{
+  "type": "filament",
+  "name": "VRTX ASA / ASA-CF (Dowell 2.85mm, 0.6mm)",
+  "filament_vendor": [
+    "VRTX (3dvortex.ru)"
+  ],
+  "filament_type": [
+    "ASA"
+  ],
+  "filament_diameter": [
+    "2.85"
+  ],
+  "filament_density": [
+    "1.16"
+  ],
+  "nozzle_temperature_initial_layer": [
+    "245"
+  ],
+  "nozzle_temperature": [
+    "252"
+  ],
+  "hot_plate_temp_initial_layer": [
+    "95"
+  ],
+  "hot_plate_temp": [
+    "95"
+  ],
+  "fan_min_speed": [
+    "0"
+  ],
+  "fan_max_speed": [
+    "40"
+  ],
+  "close_fan_the_first_x_layers": [
+    "3"
+  ],
+  "filament_max_volumetric_speed": [
+    "24"
+  ],
+  "filament_notes": [
+    "Verified Dowell Klipper: M221 60%->70%->80%, extruder_top 255->262C, PA 0.05, fan 40% from layer 4"
+  ]
+}

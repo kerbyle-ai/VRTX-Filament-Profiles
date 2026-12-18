@@ -1,0 +1,10 @@
+{
+  "type": "filament",
+  "name": "VRTX PLA CFRP CF Core @System",
+  "from": "system",
+  "instantiation": "true",
+  "inherits": "VRTX PLA CFRP CF Core @base",
+  "filament_id": "OFgtHIlg",
+  "setting_id": "rPhXhmaPv2uIzqSB",
+  "compatible_printers": []
+}

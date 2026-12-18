@@ -1,0 +1,827 @@
+[
+  {
+    "code": "vw-abs-cfrp-cf",
+    "url": "https://3dvortex.ru/catalog/vw-abs-cfrp-cf",
+    "referral": "https://3dvortex.ru/catalog/vw-abs-cfrp-cf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-abs-cfrp-cf"
+  },
+  {
+    "code": "vw-abs-carbon-fiber",
+    "url": "https://3dvortex.ru/catalog/vw-abs-carbon-fiber",
+    "referral": "https://3dvortex.ru/catalog/vw-abs-carbon-fiber?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-abs-carbon-fiber"
+  },
+  {
+    "code": "vw-abs-flame-retardant",
+    "url": "https://3dvortex.ru/catalog/vw-abs-flame-retardant",
+    "referral": "https://3dvortex.ru/catalog/vw-abs-flame-retardant?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-abs-flame-retardant"
+  },
+  {
+    "code": "vw-asa-cfrp-cf",
+    "url": "https://3dvortex.ru/catalog/vw-asa-cfrp-cf",
+    "referral": "https://3dvortex.ru/catalog/vw-asa-cfrp-cf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-asa-cfrp-cf"
+  },
+  {
+    "code": "vw-pa-cfrp-cf",
+    "url": "https://3dvortex.ru/catalog/vw-pa-cfrp-cf",
+    "referral": "https://3dvortex.ru/catalog/vw-pa-cfrp-cf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-pa-cfrp-cf"
+  },
+  {
+    "code": "vw-pa-carbon-fiber",
+    "url": "https://3dvortex.ru/catalog/vw-pa-carbon-fiber",
+    "referral": "https://3dvortex.ru/catalog/vw-pa-carbon-fiber?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-pa-carbon-fiber"
+  },
+  {
+    "code": "vw-pc-cfrp-cf",
+    "url": "https://3dvortex.ru/catalog/vw-pc-cfrp-cf",
+    "referral": "https://3dvortex.ru/catalog/vw-pc-cfrp-cf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-pc-cfrp-cf"
+  },
+  {
+    "code": "vw-pc-carbon-fiber",
+    "url": "https://3dvortex.ru/catalog/vw-pc-carbon-fiber",
+    "referral": "https://3dvortex.ru/catalog/vw-pc-carbon-fiber?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-pc-carbon-fiber"
+  },
+  {
+    "code": "vw-petg-carbon-fiber",
+    "url": "https://3dvortex.ru/catalog/vw-petg-carbon-fiber",
+    "referral": "https://3dvortex.ru/catalog/vw-petg-carbon-fiber?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-petg-carbon-fiber"
+  },
+  {
+    "code": "vw-petg-esd",
+    "url": "https://3dvortex.ru/catalog/vw-petg-esd",
+    "referral": "https://3dvortex.ru/catalog/vw-petg-esd?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-petg-esd"
+  },
+  {
+    "code": "vw-pla-cfrp-cf",
+    "url": "https://3dvortex.ru/catalog/vw-pla-cfrp-cf",
+    "referral": "https://3dvortex.ru/catalog/vw-pla-cfrp-cf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-pla-cfrp-cf"
+  },
+  {
+    "code": "vw-pla-carbon-fiber",
+    "url": "https://3dvortex.ru/catalog/vw-pla-carbon-fiber",
+    "referral": "https://3dvortex.ru/catalog/vw-pla-carbon-fiber?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-pla-carbon-fiber"
+  },
+  {
+    "code": "vw-tpu-ams",
+    "url": "https://3dvortex.ru/catalog/vw-tpu-ams",
+    "referral": "https://3dvortex.ru/catalog/vw-tpu-ams?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-tpu-ams"
+  },
+  {
+    "code": "vw-tpu-shoeflex",
+    "url": "https://3dvortex.ru/catalog/vw-tpu-shoeflex",
+    "referral": "https://3dvortex.ru/catalog/vw-tpu-shoeflex?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-tpu-shoeflex"
+  },
+  {
+    "code": "q:asa-cf",
+    "url": "https://3dvortex.ru/quantum-open/asa-cf",
+    "referral": "https://3dvortex.ru/quantum-open/asa-cf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=q-asa-cf"
+  },
+  {
+    "code": "q:asa-gf",
+    "url": "https://3dvortex.ru/quantum-open/asa-gf",
+    "referral": "https://3dvortex.ru/quantum-open/asa-gf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=q-asa-gf"
+  },
+  {
+    "code": "q:pa-ht-cf",
+    "url": "https://3dvortex.ru/quantum-open/pa-ht-cf",
+    "referral": "https://3dvortex.ru/quantum-open/pa-ht-cf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=q-pa-ht-cf"
+  },
+  {
+    "code": "q:pa-ht-gf",
+    "url": "https://3dvortex.ru/quantum-open/pa-ht-gf",
+    "referral": "https://3dvortex.ru/quantum-open/pa-ht-gf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=q-pa-ht-gf"
+  },
+  {
+    "code": "q:pc-fr-hs",
+    "url": "https://3dvortex.ru/quantum-open/pc-fr-hs",
+    "referral": "https://3dvortex.ru/quantum-open/pc-fr-hs?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=q-pc-fr-hs"
+  },
+  {
+    "code": "q:pc-cf",
+    "url": "https://3dvortex.ru/quantum-open/pc-cf",
+    "referral": "https://3dvortex.ru/quantum-open/pc-cf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=q-pc-cf"
+  },
+  {
+    "code": "q:pc-gf",
+    "url": "https://3dvortex.ru/quantum-open/pc-gf",
+    "referral": "https://3dvortex.ru/quantum-open/pc-gf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=q-pc-gf"
+  },
+  {
+    "code": "q:pet-det-fc",
+    "url": "https://3dvortex.ru/quantum-open/pet-det-fc",
+    "referral": "https://3dvortex.ru/quantum-open/pet-det-fc?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=q-pet-det-fc"
+  },
+  {
+    "code": "q:pet-cf",
+    "url": "https://3dvortex.ru/quantum-open/pet-cf",
+    "referral": "https://3dvortex.ru/quantum-open/pet-cf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=q-pet-cf"
+  },
+  {
+    "code": "q:pet-gf",
+    "url": "https://3dvortex.ru/quantum-open/pet-gf",
+    "referral": "https://3dvortex.ru/quantum-open/pet-gf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=q-pet-gf"
+  },
+  {
+    "code": "q:petg-metal",
+    "url": "https://3dvortex.ru/quantum-open/petg-metal",
+    "referral": "https://3dvortex.ru/quantum-open/petg-metal?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=q-petg-metal"
+  },
+  {
+    "code": "q:petg-gf-forged",
+    "url": "https://3dvortex.ru/quantum-open/petg-gf-forged",
+    "referral": "https://3dvortex.ru/quantum-open/petg-gf-forged?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=q-petg-gf-forged"
+  },
+  {
+    "code": "q:pp-cf",
+    "url": "https://3dvortex.ru/quantum-open/pp-cf",
+    "referral": "https://3dvortex.ru/quantum-open/pp-cf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=q-pp-cf"
+  },
+  {
+    "code": "q:pp-gf",
+    "url": "https://3dvortex.ru/quantum-open/pp-gf",
+    "referral": "https://3dvortex.ru/quantum-open/pp-gf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=q-pp-gf"
+  },
+  {
+    "code": "q:ppa",
+    "url": "https://3dvortex.ru/quantum-open/ppa",
+    "referral": "https://3dvortex.ru/quantum-open/ppa?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=q-ppa"
+  },
+  {
+    "code": "q:ppa-cf",
+    "url": "https://3dvortex.ru/quantum-open/ppa-cf",
+    "referral": "https://3dvortex.ru/quantum-open/ppa-cf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=q-ppa-cf"
+  },
+  {
+    "code": "q:ppa-gf",
+    "url": "https://3dvortex.ru/quantum-open/ppa-gf",
+    "referral": "https://3dvortex.ru/quantum-open/ppa-gf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=q-ppa-gf"
+  },
+  {
+    "code": "q:ppa-gf-fr",
+    "url": "https://3dvortex.ru/quantum-open/ppa-gf-fr",
+    "referral": "https://3dvortex.ru/quantum-open/ppa-gf-fr?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=q-ppa-gf-fr"
+  },
+  {
+    "code": "q:tpu-cf-70d",
+    "url": "https://3dvortex.ru/quantum-open/tpu-cf-70d",
+    "referral": "https://3dvortex.ru/quantum-open/tpu-cf-70d?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=q-tpu-cf-70d"
+  },
+  {
+    "code": "q:tpu-gf-70d",
+    "url": "https://3dvortex.ru/quantum-open/tpu-gf-70d",
+    "referral": "https://3dvortex.ru/quantum-open/tpu-gf-70d?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=q-tpu-gf-70d"
+  },
+  {
+    "code": "vw-abs-matte",
+    "url": "https://3dvortex.ru/catalog/vw-abs-matte",
+    "referral": "https://3dvortex.ru/catalog/vw-abs-matte?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-abs-matte"
+  },
+  {
+    "code": "vw-abs-pro",
+    "url": "https://3dvortex.ru/catalog/vw-abs-pro",
+    "referral": "https://3dvortex.ru/catalog/vw-abs-pro?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-abs-pro"
+  },
+  {
+    "code": "vw-asa",
+    "url": "https://3dvortex.ru/catalog/vw-asa",
+    "referral": "https://3dvortex.ru/catalog/vw-asa?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-asa"
+  },
+  {
+    "code": "vw-copa-hs",
+    "url": "https://3dvortex.ru/catalog/vw-copa-hs",
+    "referral": "https://3dvortex.ru/catalog/vw-copa-hs?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-copa-hs"
+  },
+  {
+    "code": "vw-pla-505b",
+    "url": "https://3dvortex.ru/catalog/vw-pla-505b",
+    "referral": "https://3dvortex.ru/catalog/vw-pla-505b?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-pla-505b"
+  },
+  {
+    "code": "vw-pa",
+    "url": "https://3dvortex.ru/catalog/vw-pa",
+    "referral": "https://3dvortex.ru/catalog/vw-pa?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-pa"
+  },
+  {
+    "code": "vw-pc",
+    "url": "https://3dvortex.ru/catalog/vw-pc",
+    "referral": "https://3dvortex.ru/catalog/vw-pc?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-pc"
+  },
+  {
+    "code": "vw-pc-pbt-blend",
+    "url": "https://3dvortex.ru/catalog/vw-pc-pbt-blend",
+    "referral": "https://3dvortex.ru/catalog/vw-pc-pbt-blend?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-pc-pbt-blend"
+  },
+  {
+    "code": "vw-petg",
+    "url": "https://3dvortex.ru/catalog/vw-petg",
+    "referral": "https://3dvortex.ru/catalog/vw-petg?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-petg"
+  },
+  {
+    "code": "vw-petg-3kg",
+    "url": "https://3dvortex.ru/catalog/vw-petg-3kg",
+    "referral": "https://3dvortex.ru/catalog/vw-petg-3kg?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-petg-3kg"
+  },
+  {
+    "code": "vw-petg-dual",
+    "url": "https://3dvortex.ru/catalog/vw-petg-dual",
+    "referral": "https://3dvortex.ru/catalog/vw-petg-dual?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-petg-dual"
+  },
+  {
+    "code": "vw-petg-glass-fiber",
+    "url": "https://3dvortex.ru/catalog/vw-petg-glass-fiber",
+    "referral": "https://3dvortex.ru/catalog/vw-petg-glass-fiber?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-petg-glass-fiber"
+  },
+  {
+    "code": "vw-petg-hyper",
+    "url": "https://3dvortex.ru/catalog/vw-petg-hyper",
+    "referral": "https://3dvortex.ru/catalog/vw-petg-hyper?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-petg-hyper"
+  },
+  {
+    "code": "vw-pla-flexible-plus",
+    "url": "https://3dvortex.ru/catalog/vw-pla-flexible-plus",
+    "referral": "https://3dvortex.ru/catalog/vw-pla-flexible-plus?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-pla-flexible-plus"
+  },
+  {
+    "code": "vw-pla-luminous",
+    "url": "https://3dvortex.ru/catalog/vw-pla-luminous",
+    "referral": "https://3dvortex.ru/catalog/vw-pla-luminous?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-pla-luminous"
+  },
+  {
+    "code": "vw-pva-water-soluble",
+    "url": "https://3dvortex.ru/catalog/vw-pva-water-soluble",
+    "referral": "https://3dvortex.ru/catalog/vw-pva-water-soluble?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-pva-water-soluble"
+  },
+  {
+    "code": "vw-pvdf",
+    "url": "https://3dvortex.ru/catalog/vw-pvdf",
+    "referral": "https://3dvortex.ru/catalog/vw-pvdf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-pvdf"
+  },
+  {
+    "code": "vw-tpu-95a",
+    "url": "https://3dvortex.ru/catalog/vw-tpu-95a",
+    "referral": "https://3dvortex.ru/catalog/vw-tpu-95a?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-tpu-95a"
+  },
+  {
+    "code": "vw-tpu-95a-hs",
+    "url": "https://3dvortex.ru/catalog/vw-tpu-95a-hs",
+    "referral": "https://3dvortex.ru/catalog/vw-tpu-95a-hs?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-tpu-95a-hs"
+  },
+  {
+    "code": "vw-tpu-silk",
+    "url": "https://3dvortex.ru/catalog/vw-tpu-silk",
+    "referral": "https://3dvortex.ru/catalog/vw-tpu-silk?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-tpu-silk"
+  },
+  {
+    "code": "vw-eng-support",
+    "url": "https://3dvortex.ru/catalog/vw-eng-support",
+    "referral": "https://3dvortex.ru/catalog/vw-eng-support?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=vw-eng-support"
+  },
+  {
+    "code": "ery-asa-carbon-fiber",
+    "url": "https://3dvortex.ru/catalog/ery-asa-carbon-fiber",
+    "referral": "https://3dvortex.ru/catalog/ery-asa-carbon-fiber?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-asa-carbon-fiber"
+  },
+  {
+    "code": "ery-petg-carbon-fiber",
+    "url": "https://3dvortex.ru/catalog/ery-petg-carbon-fiber",
+    "referral": "https://3dvortex.ru/catalog/ery-petg-carbon-fiber?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-petg-carbon-fiber"
+  },
+  {
+    "code": "ery-pla-carbon-fiber",
+    "url": "https://3dvortex.ru/catalog/ery-pla-carbon-fiber",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-carbon-fiber?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-carbon-fiber"
+  },
+  {
+    "code": "ery-pp-carbon-fiber",
+    "url": "https://3dvortex.ru/catalog/ery-pp-carbon-fiber",
+    "referral": "https://3dvortex.ru/catalog/ery-pp-carbon-fiber?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pp-carbon-fiber"
+  },
+  {
+    "code": "ery-abs",
+    "url": "https://3dvortex.ru/catalog/ery-abs",
+    "referral": "https://3dvortex.ru/catalog/ery-abs?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-abs"
+  },
+  {
+    "code": "ery-abs-glass-fiber",
+    "url": "https://3dvortex.ru/catalog/ery-abs-glass-fiber",
+    "referral": "https://3dvortex.ru/catalog/ery-abs-glass-fiber?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-abs-glass-fiber"
+  },
+  {
+    "code": "ery-abs-hyper-speed",
+    "url": "https://3dvortex.ru/catalog/ery-abs-hyper-speed",
+    "referral": "https://3dvortex.ru/catalog/ery-abs-hyper-speed?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-abs-hyper-speed"
+  },
+  {
+    "code": "ery-abs-plus",
+    "url": "https://3dvortex.ru/catalog/ery-abs-plus",
+    "referral": "https://3dvortex.ru/catalog/ery-abs-plus?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-abs-plus"
+  },
+  {
+    "code": "ery-abs-carbon-fiber",
+    "url": "https://3dvortex.ru/catalog/ery-abs-carbon-fiber",
+    "referral": "https://3dvortex.ru/catalog/ery-abs-carbon-fiber?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-abs-carbon-fiber"
+  },
+  {
+    "code": "ery-asa",
+    "url": "https://3dvortex.ru/catalog/ery-asa",
+    "referral": "https://3dvortex.ru/catalog/ery-asa?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-asa"
+  },
+  {
+    "code": "ery-asa-glass-fiber",
+    "url": "https://3dvortex.ru/catalog/ery-asa-glass-fiber",
+    "referral": "https://3dvortex.ru/catalog/ery-asa-glass-fiber?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-asa-glass-fiber"
+  },
+  {
+    "code": "ery-asa-hyper-speed",
+    "url": "https://3dvortex.ru/catalog/ery-asa-hyper-speed",
+    "referral": "https://3dvortex.ru/catalog/ery-asa-hyper-speed?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-asa-hyper-speed"
+  },
+  {
+    "code": "ery-asa-lightweight",
+    "url": "https://3dvortex.ru/catalog/ery-asa-lightweight",
+    "referral": "https://3dvortex.ru/catalog/ery-asa-lightweight?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-asa-lightweight"
+  },
+  {
+    "code": "ery-pa",
+    "url": "https://3dvortex.ru/catalog/ery-pa",
+    "referral": "https://3dvortex.ru/catalog/ery-pa?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pa"
+  },
+  {
+    "code": "ery-pa-cf-pa12-cf",
+    "url": "https://3dvortex.ru/catalog/ery-pa-cf-pa12-cf",
+    "referral": "https://3dvortex.ru/catalog/ery-pa-cf-pa12-cf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pa-cf-pa12-cf"
+  },
+  {
+    "code": "ery-pa-cf-pa6-cf",
+    "url": "https://3dvortex.ru/catalog/ery-pa-cf-pa6-cf",
+    "referral": "https://3dvortex.ru/catalog/ery-pa-cf-pa6-cf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pa-cf-pa6-cf"
+  },
+  {
+    "code": "ery-pa-gf-pa6-gf",
+    "url": "https://3dvortex.ru/catalog/ery-pa-gf-pa6-gf",
+    "referral": "https://3dvortex.ru/catalog/ery-pa-gf-pa6-gf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pa-gf-pa6-gf"
+  },
+  {
+    "code": "ery-pa-gf-pa12-gf",
+    "url": "https://3dvortex.ru/catalog/ery-pa-gf-pa12-gf",
+    "referral": "https://3dvortex.ru/catalog/ery-pa-gf-pa12-gf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pa-gf-pa12-gf"
+  },
+  {
+    "code": "ery-pc-abs-alloy",
+    "url": "https://3dvortex.ru/catalog/ery-pc-abs-alloy",
+    "referral": "https://3dvortex.ru/catalog/ery-pc-abs-alloy?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pc-abs-alloy"
+  },
+  {
+    "code": "ery-petg",
+    "url": "https://3dvortex.ru/catalog/ery-petg",
+    "referral": "https://3dvortex.ru/catalog/ery-petg?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-petg"
+  },
+  {
+    "code": "ery-petg-glass-fiber",
+    "url": "https://3dvortex.ru/catalog/ery-petg-glass-fiber",
+    "referral": "https://3dvortex.ru/catalog/ery-petg-glass-fiber?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-petg-glass-fiber"
+  },
+  {
+    "code": "ery-petg-hyper-speed",
+    "url": "https://3dvortex.ru/catalog/ery-petg-hyper-speed",
+    "referral": "https://3dvortex.ru/catalog/ery-petg-hyper-speed?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-petg-hyper-speed"
+  },
+  {
+    "code": "ery-petg-lite",
+    "url": "https://3dvortex.ru/catalog/ery-petg-lite",
+    "referral": "https://3dvortex.ru/catalog/ery-petg-lite?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-petg-lite"
+  },
+  {
+    "code": "ery-petg-matte",
+    "url": "https://3dvortex.ru/catalog/ery-petg-matte",
+    "referral": "https://3dvortex.ru/catalog/ery-petg-matte?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-petg-matte"
+  },
+  {
+    "code": "ery-petg-translucent-hyper-speed",
+    "url": "https://3dvortex.ru/catalog/ery-petg-translucent-hyper-speed",
+    "referral": "https://3dvortex.ru/catalog/ery-petg-translucent-hyper-speed?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-petg-translucent-hyper-speed"
+  },
+  {
+    "code": "ery-petg-translucent-multi-color-hyper-speed",
+    "url": "https://3dvortex.ru/catalog/ery-petg-translucent-multi-color-hyper-speed",
+    "referral": "https://3dvortex.ru/catalog/ery-petg-translucent-multi-color-hyper-speed?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-petg-translucent-multi-color-hyper-speed"
+  },
+  {
+    "code": "ery-pla-burnt-titanium",
+    "url": "https://3dvortex.ru/catalog/ery-pla-burnt-titanium",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-burnt-titanium?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-burnt-titanium"
+  },
+  {
+    "code": "ery-pla-burnt-titanium-dual-color",
+    "url": "https://3dvortex.ru/catalog/ery-pla-burnt-titanium-dual-color",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-burnt-titanium-dual-color?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-burnt-titanium-dual-color"
+  },
+  {
+    "code": "ery-pla-burnt-titanium-rainbow",
+    "url": "https://3dvortex.ru/catalog/ery-pla-burnt-titanium-rainbow",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-burnt-titanium-rainbow?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-burnt-titanium-rainbow"
+  },
+  {
+    "code": "ery-pla-burnt-titanium-tri-color",
+    "url": "https://3dvortex.ru/catalog/ery-pla-burnt-titanium-tri-color",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-burnt-titanium-tri-color?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-burnt-titanium-tri-color"
+  },
+  {
+    "code": "ery-pla-galaxy-glitter-sparkly",
+    "url": "https://3dvortex.ru/catalog/ery-pla-galaxy-glitter-sparkly",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-galaxy-glitter-sparkly?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-galaxy-glitter-sparkly"
+  },
+  {
+    "code": "ery-pla-glow-in-dark",
+    "url": "https://3dvortex.ru/catalog/ery-pla-glow-in-dark",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-glow-in-dark?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-glow-in-dark"
+  },
+  {
+    "code": "ery-pla-glow-in-dark-rainbow",
+    "url": "https://3dvortex.ru/catalog/ery-pla-glow-in-dark-rainbow",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-glow-in-dark-rainbow?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-glow-in-dark-rainbow"
+  },
+  {
+    "code": "ery-pla-lightweight",
+    "url": "https://3dvortex.ru/catalog/ery-pla-lightweight",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-lightweight?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-lightweight"
+  },
+  {
+    "code": "ery-pla-lite-rainbow",
+    "url": "https://3dvortex.ru/catalog/ery-pla-lite-rainbow",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-lite-rainbow?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-lite-rainbow"
+  },
+  {
+    "code": "ery-pla-marble",
+    "url": "https://3dvortex.ru/catalog/ery-pla-marble",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-marble?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-marble"
+  },
+  {
+    "code": "ery-pla-matte",
+    "url": "https://3dvortex.ru/catalog/ery-pla-matte",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-matte?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-matte"
+  },
+  {
+    "code": "ery-pla-matte-dual-color",
+    "url": "https://3dvortex.ru/catalog/ery-pla-matte-dual-color",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-matte-dual-color?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-matte-dual-color"
+  },
+  {
+    "code": "ery-pla-matte-dual-color-combination",
+    "url": "https://3dvortex.ru/catalog/ery-pla-matte-dual-color-combination",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-matte-dual-color-combination?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-matte-dual-color-combination"
+  },
+  {
+    "code": "ery-pla-matte-gradient-multi-color",
+    "url": "https://3dvortex.ru/catalog/ery-pla-matte-gradient-multi-color",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-matte-gradient-multi-color?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-matte-gradient-multi-color"
+  },
+  {
+    "code": "ery-pla-matte-hyper-speed",
+    "url": "https://3dvortex.ru/catalog/ery-pla-matte-hyper-speed",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-matte-hyper-speed?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-matte-hyper-speed"
+  },
+  {
+    "code": "ery-pla-matte-hyper-speed-gradient-multi-color",
+    "url": "https://3dvortex.ru/catalog/ery-pla-matte-hyper-speed-gradient-multi-color",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-matte-hyper-speed-gradient-multi-color?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-matte-hyper-speed-gradient-multi-color"
+  },
+  {
+    "code": "ery-pla-matte-hyper-speed-tri-color",
+    "url": "https://3dvortex.ru/catalog/ery-pla-matte-hyper-speed-tri-color",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-matte-hyper-speed-tri-color?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-matte-hyper-speed-tri-color"
+  },
+  {
+    "code": "ery-pla-matte-lite-rainbow",
+    "url": "https://3dvortex.ru/catalog/ery-pla-matte-lite-rainbow",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-matte-lite-rainbow?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-matte-lite-rainbow"
+  },
+  {
+    "code": "ery-pla-matte-rainbow",
+    "url": "https://3dvortex.ru/catalog/ery-pla-matte-rainbow",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-matte-rainbow?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-matte-rainbow"
+  },
+  {
+    "code": "ery-pla-pla-pro-hyper-speed",
+    "url": "https://3dvortex.ru/catalog/ery-pla-pla-pro-hyper-speed",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-pla-pro-hyper-speed?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-pla-pro-hyper-speed"
+  },
+  {
+    "code": "ery-pla-pla-plus-pro",
+    "url": "https://3dvortex.ru/catalog/ery-pla-pla-plus-pro",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-pla-plus-pro?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-pla-plus-pro"
+  },
+  {
+    "code": "ery-pla-rainbow-1",
+    "url": "https://3dvortex.ru/catalog/ery-pla-rainbow-1",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-rainbow-1?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-rainbow-1"
+  },
+  {
+    "code": "ery-pla-rainbow-5-rapid-twisted",
+    "url": "https://3dvortex.ru/catalog/ery-pla-rainbow-5-rapid-twisted",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-rainbow-5-rapid-twisted?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-rainbow-5-rapid-twisted"
+  },
+  {
+    "code": "ery-pla-rock",
+    "url": "https://3dvortex.ru/catalog/ery-pla-rock",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-rock?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-rock"
+  },
+  {
+    "code": "ery-pla-silk",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk"
+  },
+  {
+    "code": "ery-pla-silk-coffee-gold",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-coffee-gold",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-coffee-gold?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-coffee-gold"
+  },
+  {
+    "code": "ery-pla-silk-copper",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-copper",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-copper?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-copper"
+  },
+  {
+    "code": "ery-pla-silk-dual-color-black-dark-gold",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-dual-color-black-dark-gold",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-dual-color-black-dark-gold?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-dual-color-black-dark-gold"
+  },
+  {
+    "code": "ery-pla-silk-dual-color-gold-blue",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-dual-color-gold-blue",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-dual-color-gold-blue?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-dual-color-gold-blue"
+  },
+  {
+    "code": "ery-pla-silk-dual-color-gold-copper",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-dual-color-gold-copper",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-dual-color-gold-copper?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-dual-color-gold-copper"
+  },
+  {
+    "code": "ery-pla-silk-dual-color-gold-purple",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-dual-color-gold-purple",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-dual-color-gold-purple?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-dual-color-gold-purple"
+  },
+  {
+    "code": "ery-pla-silk-dual-color-gold-silver",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-dual-color-gold-silver",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-dual-color-gold-silver?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-dual-color-gold-silver"
+  },
+  {
+    "code": "ery-pla-silk-hyper-speed-dual-color-black-dark-gold",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-hyper-speed-dual-color-black-dark-gold",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-hyper-speed-dual-color-black-dark-gold?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-hyper-speed-dual-color-black-dark-gold"
+  },
+  {
+    "code": "ery-pla-silk-hyper-speed-dual-color-gold-purple",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-hyper-speed-dual-color-gold-purple",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-hyper-speed-dual-color-gold-purple?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-hyper-speed-dual-color-gold-purple"
+  },
+  {
+    "code": "ery-pla-silk-hyper-speed-dual-color-midnight-blue-silver",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-hyper-speed-dual-color-midnight-blue-silver",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-hyper-speed-dual-color-midnight-blue-silver?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-hyper-speed-dual-color-midnight-blue-silver"
+  },
+  {
+    "code": "ery-pla-silk-dual-color-midnight-blue-silver",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-dual-color-midnight-blue-silver",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-dual-color-midnight-blue-silver?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-dual-color-midnight-blue-silver"
+  },
+  {
+    "code": "ery-pla-silk-dual-color-red-gold",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-dual-color-red-gold",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-dual-color-red-gold?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-dual-color-red-gold"
+  },
+  {
+    "code": "ery-pla-silk-dual-color",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-dual-color",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-dual-color?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-dual-color"
+  },
+  {
+    "code": "ery-pla-silk-dual-color-combination",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-dual-color-combination",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-dual-color-combination?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-dual-color-combination"
+  },
+  {
+    "code": "ery-pla-silk-gold",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-gold",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-gold?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-gold"
+  },
+  {
+    "code": "ery-pla-silk-gradient",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-gradient",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-gradient?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-gradient"
+  },
+  {
+    "code": "ery-pla-silk-gunmetal",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-gunmetal",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-gunmetal?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-gunmetal"
+  },
+  {
+    "code": "ery-pla-silk-hyper-speed-dual-color",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-hyper-speed-dual-color",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-hyper-speed-dual-color?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-hyper-speed-dual-color"
+  },
+  {
+    "code": "ery-pla-silk-hyper-speed-quadruple-color",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-hyper-speed-quadruple-color",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-hyper-speed-quadruple-color?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-hyper-speed-quadruple-color"
+  },
+  {
+    "code": "ery-pla-silk-hyper-speed-tri-color",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-hyper-speed-tri-color",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-hyper-speed-tri-color?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-hyper-speed-tri-color"
+  },
+  {
+    "code": "ery-pla-silk-liquid-gold",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-liquid-gold",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-liquid-gold?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-liquid-gold"
+  },
+  {
+    "code": "ery-pla-silk-metallic-fuchsia",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-metallic-fuchsia",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-metallic-fuchsia?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-metallic-fuchsia"
+  },
+  {
+    "code": "ery-pla-silk-quad-emerald-athene",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-quad-emerald-athene",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-quad-emerald-athene?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-quad-emerald-athene"
+  },
+  {
+    "code": "ery-pla-silk-quad-gorgeous-sum",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-quad-gorgeous-sum",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-quad-gorgeous-sum?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-quad-gorgeous-sum"
+  },
+  {
+    "code": "ery-pla-silk-quad-metallic-frenzy",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-quad-metallic-frenzy",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-quad-metallic-frenzy?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-quad-metallic-frenzy"
+  },
+  {
+    "code": "ery-pla-silk-quad-royal-essence",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-quad-royal-essence",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-quad-royal-essence?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-quad-royal-essence"
+  },
+  {
+    "code": "ery-pla-silk-quad-twilight-glow",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-quad-twilight-glow",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-quad-twilight-glow?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-quad-twilight-glow"
+  },
+  {
+    "code": "ery-pla-silk-rose-gold",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-rose-gold",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-rose-gold?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-rose-gold"
+  },
+  {
+    "code": "ery-pla-silk-silver",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-silver",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-silver?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-silver"
+  },
+  {
+    "code": "ery-pla-silk-tri-color-black-gold-purple",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-tri-color-black-gold-purple",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-tri-color-black-gold-purple?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-tri-color-black-gold-purple"
+  },
+  {
+    "code": "ery-pla-silk-tri-color-black-red-gold",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-tri-color-black-red-gold",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-tri-color-black-red-gold?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-tri-color-black-red-gold"
+  },
+  {
+    "code": "ery-pla-silk-tri-color-gold-blue-purple",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-tri-color-gold-blue-purple",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-tri-color-gold-blue-purple?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-tri-color-gold-blue-purple"
+  },
+  {
+    "code": "ery-pla-silk-tri-color-gold-green-purple",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-tri-color-gold-green-purple",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-tri-color-gold-green-purple?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-tri-color-gold-green-purple"
+  },
+  {
+    "code": "ery-pla-silk-tri-color-gold-silver-copper",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-tri-color-gold-silver-copper",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-tri-color-gold-silver-copper?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-tri-color-gold-silver-copper"
+  },
+  {
+    "code": "ery-pla-silk-hyper-speed-tri-color-black-red-gold",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-hyper-speed-tri-color-black-red-gold",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-hyper-speed-tri-color-black-red-gold?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-hyper-speed-tri-color-black-red-gold"
+  },
+  {
+    "code": "ery-pla-silk-hyper-speed-tri-color-red-purple-gold",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-hyper-speed-tri-color-red-purple-gold",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-hyper-speed-tri-color-red-purple-gold?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-hyper-speed-tri-color-red-purple-gold"
+  },
+  {
+    "code": "ery-pla-silk-tri-color-jewel-green-orange-red-gold",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-tri-color-jewel-green-orange-red-gold",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-tri-color-jewel-green-orange-red-gold?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-tri-color-jewel-green-orange-red-gold"
+  },
+  {
+    "code": "ery-pla-silk-tri-color-red-purple-gold",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-tri-color-red-purple-gold",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-tri-color-red-purple-gold?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-tri-color-red-purple-gold"
+  },
+  {
+    "code": "ery-pla-silk-tri-color",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-tri-color",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-tri-color?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-tri-color"
+  },
+  {
+    "code": "ery-pla-silk-tri-color-combination",
+    "url": "https://3dvortex.ru/catalog/ery-pla-silk-tri-color-combination",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-silk-tri-color-combination?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-silk-tri-color-combination"
+  },
+  {
+    "code": "ery-pla",
+    "url": "https://3dvortex.ru/catalog/ery-pla",
+    "referral": "https://3dvortex.ru/catalog/ery-pla?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla"
+  },
+  {
+    "code": "ery-pla-standard-hyper-speed",
+    "url": "https://3dvortex.ru/catalog/ery-pla-standard-hyper-speed",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-standard-hyper-speed?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-standard-hyper-speed"
+  },
+  {
+    "code": "ery-pla-ultra-silk-bronze",
+    "url": "https://3dvortex.ru/catalog/ery-pla-ultra-silk-bronze",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-ultra-silk-bronze?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-ultra-silk-bronze"
+  },
+  {
+    "code": "ery-pla-ultra-silk-copper",
+    "url": "https://3dvortex.ru/catalog/ery-pla-ultra-silk-copper",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-ultra-silk-copper?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-ultra-silk-copper"
+  },
+  {
+    "code": "ery-pla-ultra-silk-dark-gold",
+    "url": "https://3dvortex.ru/catalog/ery-pla-ultra-silk-dark-gold",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-ultra-silk-dark-gold?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-ultra-silk-dark-gold"
+  },
+  {
+    "code": "ery-pla-ultra-silk-gold",
+    "url": "https://3dvortex.ru/catalog/ery-pla-ultra-silk-gold",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-ultra-silk-gold?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-ultra-silk-gold"
+  },
+  {
+    "code": "ery-pla-ultra-silk-silver",
+    "url": "https://3dvortex.ru/catalog/ery-pla-ultra-silk-silver",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-ultra-silk-silver?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-ultra-silk-silver"
+  },
+  {
+    "code": "ery-pla-ultra-silk",
+    "url": "https://3dvortex.ru/catalog/ery-pla-ultra-silk",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-ultra-silk?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-ultra-silk"
+  },
+  {
+    "code": "ery-pla-wood-1",
+    "url": "https://3dvortex.ru/catalog/ery-pla-wood-1",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-wood-1?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-wood-1"
+  },
+  {
+    "code": "ery-pla-lite",
+    "url": "https://3dvortex.ru/catalog/ery-pla-lite",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-lite?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-lite"
+  },
+  {
+    "code": "ery-pla-matte-lite",
+    "url": "https://3dvortex.ru/catalog/ery-pla-matte-lite",
+    "referral": "https://3dvortex.ru/catalog/ery-pla-matte-lite?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pla-matte-lite"
+  },
+  {
+    "code": "ery-pp",
+    "url": "https://3dvortex.ru/catalog/ery-pp",
+    "referral": "https://3dvortex.ru/catalog/ery-pp?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pp"
+  },
+  {
+    "code": "ery-ppa-cf-cf25",
+    "url": "https://3dvortex.ru/catalog/ery-ppa-cf-cf25",
+    "referral": "https://3dvortex.ru/catalog/ery-ppa-cf-cf25?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-ppa-cf-cf25"
+  },
+  {
+    "code": "ery-pps-cf",
+    "url": "https://3dvortex.ru/catalog/ery-pps-cf",
+    "referral": "https://3dvortex.ru/catalog/ery-pps-cf?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-pps-cf"
+  },
+  {
+    "code": "ery-tpu-85a",
+    "url": "https://3dvortex.ru/catalog/ery-tpu-85a",
+    "referral": "https://3dvortex.ru/catalog/ery-tpu-85a?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-tpu-85a"
+  },
+  {
+    "code": "ery-tpu-90a",
+    "url": "https://3dvortex.ru/catalog/ery-tpu-90a",
+    "referral": "https://3dvortex.ru/catalog/ery-tpu-90a?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-tpu-90a"
+  },
+  {
+    "code": "ery-tpu-95a",
+    "url": "https://3dvortex.ru/catalog/ery-tpu-95a",
+    "referral": "https://3dvortex.ru/catalog/ery-tpu-95a?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-tpu-95a"
+  },
+  {
+    "code": "ery-tpu-95a-hyper-speed",
+    "url": "https://3dvortex.ru/catalog/ery-tpu-95a-hyper-speed",
+    "referral": "https://3dvortex.ru/catalog/ery-tpu-95a-hyper-speed?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-tpu-95a-hyper-speed"
+  },
+  {
+    "code": "ery-tpu-95a-rainbow",
+    "url": "https://3dvortex.ru/catalog/ery-tpu-95a-rainbow",
+    "referral": "https://3dvortex.ru/catalog/ery-tpu-95a-rainbow?utm_source=github&utm_medium=referral&utm_campaign=vrtx_profiles&utm_content=ery-tpu-95a-rainbow"
+  }
+]
