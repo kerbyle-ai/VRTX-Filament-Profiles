@@ -1,0 +1,62 @@
+[
+  {
+    "material": "PETG-CF",
+    "property": "Модуль упругости XY / XY modulus",
+    "unit": "MPa",
+    "VRTX": 3708,
+    "ERYONE": 1769,
+    "source": "engineering/Сравнения_отдельные/Сравнение_PETG_CF_VRTX_vs_ERYONE.pdf",
+    "page": 1,
+    "evidence": "supplier comparison"
+  },
+  {
+    "material": "PETG-CF",
+    "property": "Растяжение XY / XY tensile strength",
+    "unit": "MPa",
+    "VRTX": 60.1,
+    "ERYONE": 48.7,
+    "source": "engineering/Сравнения_отдельные/Сравнение_PETG_CF_VRTX_vs_ERYONE.pdf",
+    "page": 1,
+    "evidence": "supplier comparison"
+  },
+  {
+    "material": "PETG-CF",
+    "property": "Растяжение Z / Z tensile strength",
+    "unit": "MPa",
+    "VRTX": 42.1,
+    "ERYONE": 24.1,
+    "source": "engineering/Сравнения_отдельные/Сравнение_PETG_CF_VRTX_vs_ERYONE.pdf",
+    "page": 1,
+    "evidence": "supplier comparison"
+  },
+  {
+    "material": "PETG-CF",
+    "property": "Шарпи с надрезом / Notched Charpy",
+    "unit": "kJ/m²",
+    "VRTX": 18,
+    "ERYONE": 3,
+    "source": "engineering/Сравнения_отдельные/Сравнение_PETG_CF_VRTX_vs_ERYONE.pdf",
+    "page": 1,
+    "evidence": "supplier comparison"
+  },
+  {
+    "material": "ASA-CF",
+    "property": "Прочность при растяжении / Tensile strength",
+    "unit": "MPa",
+    "VRTX": 44,
+    "ERYONE": 39.1,
+    "source": "source/04_Сравнения_материалов/Сравнение_VRTX_ASA-CF_vs_ERYONE.pdf",
+    "page": 1,
+    "evidence": "supplier comparison"
+  },
+  {
+    "material": "ASA-CF",
+    "property": "HDT при 0,45 МПа / HDT at 0.45 MPa",
+    "unit": "°C",
+    "VRTX": 99,
+    "ERYONE": 86,
+    "source": "source/04_Сравнения_материалов/Сравнение_VRTX_ASA-CF_vs_ERYONE.pdf",
+    "page": 1,
+    "evidence": "supplier comparison"
+  }
+]
